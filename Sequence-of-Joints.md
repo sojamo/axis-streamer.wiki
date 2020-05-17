@@ -1,8 +1,8 @@
 ## Breakdown and sequence of joints within a single OSC message
 
-Joints are sent as in a single message with a sequence of floats. For an OSC message address pattern ending with `allPositionAbsolute`, there are 24 (joints) x 3 (xyz-position) floats delivered in that message. 
+Joints are sent as in a single message with a sequence of floats. For an OSC message address pattern ending with `allPositionAbsolute`, there are 24 (joints) x 3 (xyz-position) floats delivered in that message. The order of the joints is shown as follows in the numbered list below. 
 
-The sequence of joints is as follows in the numbered list below. OSC message address pattern ending with `allAbsolute` includes both absolute position and rotation angle for each joint, the number of floats delivered with one message is 24 (joints) x 6 (xyz-position and xyz-rotation).
+OSC message address pattern ending with `allAbsolute` includes both absolute position and rotation angle for each joint, the number of floats delivered with one message is 24 (joints) x 6 (xyz-position and xyz-rotation).
 
 0. Hips
 1. RightUpLeg
