@@ -16,7 +16,7 @@ After the packages are downloaded and installed, run `yarn run with help` to pri
 
 To use custom settings files, run `yarn run with --mode load --settings settings-template.json` which will load the settings from _external → storage → settings → settings-template.json_ ([breakdown of settings](https://github.com/sojamo/axis-streamer/wiki/Settings)).
 
-#### Listen to data
+#### Broadcast data
 By default data is streamed via OSC to 127.0.0.1 and port 5001. Use openFrameworks, Processing, Touch Designer, etc. to read OSC on port 5001.
 
 To view the .bvh data in action and animated, go to http://localhost:5080
