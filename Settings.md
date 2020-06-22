@@ -158,7 +158,7 @@ Section broadcast describes the remote destinations to which streams should be b
 * **label** to textually identify destination 
 * **split** data values by default are broadcasted packed into one message, if however each data point should be sent as individual values eg. a requirement for receiving OSC in Unreal Engine, then split should be set to true (default is false). 
 * **range** By default all joints of a body (see [BvhConstants](https://github.com/sojamo/axis-streamer/blob/master/src/bvh/BvhConstants.js)) will be broadcasted. If however only a selection should be broadcasted, these must be listed under range. 
-* **requestById** In case of many streams exist at the same time, identify the streams you want to receive by adding the id of a stream to the requestById array.
+* **requestById** If many streams exist simultaneously, identify the streams you want to receive by adding the Id of a stream to the requestById array.
 * **port**  the destination's listening port.
 
 ``` json
