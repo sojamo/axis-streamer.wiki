@@ -23,7 +23,7 @@ To view the .bvh data in action and animated, go to http://localhost:5080
 
 --------------
 
-<sup>1</sup> see [Settings.js](https://github.com/sojamo/axis-streamer/blob/master/src/Settings.js) and ([breakdown of Settings](https://github.com/sojamo/axis-streamer/wiki/Settings))
+<sup>1</sup> see [Settings.js](https://github.com/sojamo/axis-streamer/blob/master/src/Settings.js) and [breakdown of Settings](https://github.com/sojamo/axis-streamer/wiki/Settings)
 
 
 
