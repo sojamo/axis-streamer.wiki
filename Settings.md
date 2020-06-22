@@ -64,7 +64,7 @@ A template file (settings-teemplate.json) can be found inside the [assets](https
 
 ### Label
 
-You can label your settings file. The label will be logged to the console when axis-streamer is run. 
+Settings can be labeled. The label will be logged to the console when axis-streamer is started. 
 
 ``` json 
 {
@@ -74,7 +74,7 @@ You can label your settings file. The label will be logged to the console when a
 
 ### General
 
-Section _general_ contains osc settings to set the address and port number for the OSC server. The freq settings are used for internal updates to set internally update the model of the incoming body streams and bvh data *general.freq.update*, the broadcast frequency is reflected in the settings for *general.freq.broadcast* and determines the frequency in millis at which network packets are sent.
+Section _general_ contains osc settings to set the address and port number for the OSC server. The freq settings are used for internal updates to set internally update the model of the incoming body streams and bvh data **general.freq.update**, the broadcast frequency is reflected in the settings for **general.freq.broadcast** and determines the frequency in millis at which network packets are sent.
 
 ``` json
 { 
