@@ -21,6 +21,8 @@ By default data is streamed via OSC to 127.0.0.1 and port 5001. Use openFramewor
 
 To view the .bvh data in action and animated, go to http://localhost:5080
 
+--------------
+
 <sup>1</sup> see [Settings.js](https://github.com/sojamo/axis-streamer/blob/master/src/Settings.js) and ([breakdown of Settings](https://github.com/sojamo/axis-streamer/wiki/Settings))
 
 
