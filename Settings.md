@@ -60,3 +60,14 @@ A template file (settings-teemplate.json) can be found inside the [assets](https
 }
 
 ```
+
+## Label
+
+You can label your settings file. The label will be logged to the console when axis-streamer is run. 
+
+``` json 
+{
+  "label": "settings-template"
+}
+```
+
