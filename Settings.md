@@ -108,8 +108,26 @@ Section load contains a list of bvh files that can be loaded when axis-streamer 
         "id": 2,
         "filePath": "storage/bvh/test.bvh",
         "label": "a-file"
-      }
+      }, ... add more
     ]
   }
 }
 ```
+
+### Streams
+Section streams contains details about incoming data streaming from another application eg. Axis Neuron. Streams can be enabled and disabled by setting the active flag accordingly. Each stream requires a unique numeric id by which it is then identified when data is broadcasted.
+
+``` json
+{ 
+  "streams": [
+    {
+      "active": true,
+      "id": 1,
+      "address": "127.0.0.1",
+      "label": "local",
+      "type": "axis-neuron"
+    }
+  ]
+}
+```
+
