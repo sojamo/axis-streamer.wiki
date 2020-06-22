@@ -14,7 +14,7 @@ Inside folder _axis-streamer-0.3.1_ change directory to `cd axis-streamer` and c
 #### Run
 After the packages are downloaded and installed, run `yarn run help` to print out a list of options in the terminal to start the axis streamer. For example `yarn run with --mode load` will run axis streamer with default settings <sup>1</sup> and will load two .bvh files from folder _external → storage → bvh_. 
 
-To use custom settings files, run `yarn run with --mode load --settings settings-template.json` which will load the settings from _external → storage → settings → settings-template.json_ ([breakdown of settings](https://github.com/sojamo/axis-streamer/wiki/Settings)).
+To use custom settings files, run `yarn run with --mode load --settings settings-template.json` which will load the settings from _external → storage → settings → settings-template.json_ ([breakdown of Settings](https://github.com/sojamo/axis-streamer/wiki/Settings)).
 
 #### Broadcast data
 By default data is streamed via OSC to 127.0.0.1 and port 5001. Use openFrameworks, Processing, Touch Designer, etc. to read OSC on port 5001.
