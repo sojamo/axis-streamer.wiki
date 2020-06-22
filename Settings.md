@@ -1,4 +1,62 @@
 Settings can be used to customise axis-streamer. Settings files are located inside folder _external → storage → settings_.  Since folder external lives outside the axis-streamer folder, the external folder structure must be created (manually), please follow the instructions outlined in the [readme](https://github.com/sojamo/axis-streamer/blob/master/README.md#installation) file.
 
-A template file (settings-teemplate.json) can be found inside the [assets](https://github.com/sojamo/axis-streamer/tree/master/assets) folder and can be copied over to _external → storage → settings_. Also from the assets folder, do copy file test.bvh to _external → storage → bvh_.
+A template file (settings-teemplate.json) can be found inside the [assets](https://github.com/sojamo/axis-streamer/tree/master/assets) folder and can be copied over to _external → storage → settings_. Also from the assets folder, do copy file _test.bvh_ to _external → storage → bvh_.
 
+``` json 
+{
+  "label": "settings-template",
+  "general": {
+    "osc": {
+      "port": 5000,
+      "address": "0.0.0.0"
+    },
+    "freq": {
+      "update": 20,
+      "broadcast": 100
+    },
+    "external": {
+      "dir": "../external/"
+    }
+  },
+  "load": {
+    "files": [
+      {
+        "active": true,
+        "id": 2,
+        "filePath": "storage/bvh/test.bvh",
+        "label": "a-file"
+      }
+    ]
+  },
+  "streams": [
+    {
+      "active": true,
+      "id": 1,
+      "address": "127.0.0.1",
+      "label": "local",
+      "type": "axis-neuron"
+    }
+  ],
+  "server": {
+    "web": {
+      "path": {
+        "public": "public/",
+        "app": "../external/app/"
+      },
+      "port": 5080
+    }
+  },
+  "broadcast": {
+    "osc": [
+      {
+        "active": true,
+        "address": "127.0.0.1",
+        "format": "xyz",
+        "label": "local-5001",
+        "port": 5001
+      }
+    ]
+  }
+}
+
+```
