@@ -12,7 +12,7 @@ After download is complete, unzip the downloaded .zip file, then use a Terminal 
 Inside folder _axis-streamer-0.3.1_ change directory to `cd axis-streamer` and call `yarn` to install all necessary node modules. This requires node.js and yarn to be installed, see [install-command-line-tools](https://github.com/sojamo/axis-streamer/tree/master#install-command-line-tools) for more details if you haven't installed those tools yet.
 
 #### Run
-After the packages are downloaded and installed, run `yarn run help` to print out a list of options in the terminal to start the axis streamer. For example `yarn run with --mode load` will run axis streamer with default settings (see [Settings.js](https://github.com/sojamo/axis-streamer/blob/master/src/Settings.js)) and will load two .bvh files from folder _external → storage → bvh_. 
+After the packages are downloaded and installed, run `yarn run help` to print out a list of options in the terminal to start the axis streamer. For example `yarn run with --mode load` will run axis streamer with default settings[^1] and will load two .bvh files from folder _external → storage → bvh_. 
 
 To use custom settings files, run `yarn run with --mode load --settings settings-template.json` which will load the settings from _external → storage → settings → settings-template.json_ ([breakdown of settings](https://github.com/sojamo/axis-streamer/wiki/Settings)).
 
@@ -21,7 +21,7 @@ By default data is streamed via OSC to 127.0.0.1 and port 5001. Use openFramewor
 
 To view the .bvh data in action and animated, go to http://localhost:5080
 
-
+[^1]: see [Settings.js](https://github.com/sojamo/axis-streamer/blob/master/src/Settings.js)
 
 
 
