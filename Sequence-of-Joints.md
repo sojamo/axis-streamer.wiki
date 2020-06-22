@@ -4,6 +4,7 @@ Joints are sent as in a single message with a sequence of floats. For an OSC mes
 
 OSC message address pattern ending with `allAbsolute` includes both absolute position and rotation angle for each joint, the number of floats delivered with one message is 24 (joints) x 6 (xyz-position and xyz-rotation).
 
+```
 0. Hips
 1. RightUpLeg
 2. RightLeg
@@ -28,3 +29,4 @@ OSC message address pattern ending with `allAbsolute` includes both absolute pos
 21. Spine2
 22. Spine1
 23. Spine
+```
