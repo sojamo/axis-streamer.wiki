@@ -93,3 +93,23 @@ Section _general_ contains osc settings to set the address and port number for t
   }
 }
 ```
+
+### Load
+
+Section load contains a list of bvh files that can be loaded when axis-streamer launches. Files can be listed inside **load.files** and can be enabled or disabled by the setting of active **load.files[n].active**. Each file must have a unique id **load.files[n].id** by which it is identified later when broadcasting state and changes.
+
+
+``` json
+{
+  "load": {
+    "files": [
+      {
+        "active": true,
+        "id": 2,
+        "filePath": "storage/bvh/test.bvh",
+        "label": "a-file"
+      }
+    ]
+  }
+}
+```
