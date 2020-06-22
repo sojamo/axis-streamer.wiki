@@ -108,8 +108,7 @@ Section load contains a list of bvh files that can be loaded when axis-streamer 
         "id": 2,
         "filePath": "storage/bvh/test.bvh",
         "label": "a-file"
-      }, 
-      /* ... add more */
+      }
     ]
   }
 }
