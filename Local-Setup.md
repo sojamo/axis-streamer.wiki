@@ -9,7 +9,7 @@ After download is completed, unzip the downloaded .zip file, then use a Terminal
 
 After the packages are downloaded and installed, run `yarn run with help' to print out a list of options in the terminal to start the axis streamer. For example `yarn run with --mode load` will run axis streamer with default settings and will load two .bvh files from folder _external → storage → bvh_. 
 
-To use custom settings files, run `yarn run with --mode load --settings settings-template.json` which will load the settings from _external → storage → settings → settings-template.json_.
+To use custom settings files, run `yarn run with --mode load --settings settings-template.json` which will load the settings from _external → storage → settings → settings-template.json_ ([breakdown of settings](https://github.com/sojamo/axis-streamer/wiki/Settings)).
 
 To view the .bvh data in action and animated, go to http://localhost:5080
 
