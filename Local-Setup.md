@@ -1,5 +1,8 @@
 ## Download
 
+
+### Version 0.3.1
+
 Download version [0.3.1](https://github.com/sojamo/axis-streamer/releases/tag/0.3.1) from the [release](https://github.com/sojamo/axis-streamer/releases) section, [axis-streamer-0.3.1.zip](https://github.com/sojamo/axis-streamer/releases/download/0.3.1/axis-streamer-0.3.1.zip).
 
 After download is complete, use a Terminal and cd into folder _axis-streamer-0.3.1_. From here change directory to `cd axis-streamer` and call `yarn` to install node modules. This requires node.js and yarn to be installed, see [install-command-line-tools](https://github.com/sojamo/axis-streamer/tree/master#install-command-line-tools) for more details.
