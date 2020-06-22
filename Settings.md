@@ -130,4 +130,51 @@ Section streams contains details about incoming data streaming from another appl
   ]
 }
 ```
+### Server
 
+By default axis streamer launches a Web Server (at default port 5080) which can be used to observe the changes that are streaming in or are read from file. The website files are stored inside folder public (which is part of the repo) and in addition an external folder which can be accessed in the browser at eg. http://localhost:5080/app or any other sub-folder as defined by **server.web.path.app**
+
+``` json
+{
+  "server": {
+    "web": {
+      "path": {
+        "public": "public/",
+        "app": "../external/app/"
+      },
+      "port": 5080
+    }
+  }
+}
+```
+
+### Broadcast
+
+Section broadcast describes the remote destinations to which streams should be broadcasted to. Currently these destinations should be listening for OSC (over UDP) messages.
+
+* **active** enable or disable destination
+* **address** the destinations IP address
+* **format** which type of data should be broadcasted (xyz for absolute position and xyzuvw for absolute position and rotation)
+* **label** to textually identify destination 
+* **split** data values by default are broadcasted packed into one message, if however each data point should be sent as individual values eg. a requirement for receiving OSC in Unreal Engine, then split should be set to true (default is false). 
+* **range** By default all joints of a body (see [BvhConstants](https://github.com/sojamo/axis-streamer/blob/master/src/bvh/BvhConstants.js)) will be broadcasted. If however only a selection should be broadcasted, these must be listed under range. 
+
+
+``` json
+{
+  "broadcast": {
+    "osc": [
+      {
+        "active": true,
+        "address": "127.0.0.1",
+        "format": "xyz",
+        "label": "local-5001",
+        "split: true,
+        "range": ["Head", "Hips"],
+        "requestById": [1,2],
+        "port": 5001
+      }
+    ]
+  }
+}
+```
